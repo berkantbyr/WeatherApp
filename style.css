@@ -1,0 +1,86 @@
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+#all {
+    min-height: 100vh;
+    background-image: url("img/background.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #111;
+}
+
+
+#AllContent {
+    width: 90%;
+    max-width: 500px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    padding: 16px;
+}
+
+
+#weather {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+
+#header form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#input {
+    width: 100%;
+    height: 40px;
+    padding: 0 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+#input::placeholder {
+    color: #666;
+}
+
+#input:focus {
+    outline: none;
+    border-color: #888;
+}
+
+
+#hr {
+    border: none;
+    height: 1px;
+    background: #ddd;
+    width: 100%;
+    margin: 8px 0;
+}
+
+
+#output {
+    text-align: center;
+    padding: 8px 4px;
+    min-height: 40px;
+}
+
+#output h1:first-child {
+    font-size: 20px;
+}
+
+#output h1:last-child {
+    font-size: 18px;
+    color: #0d6efd;
+}
+
